@@ -8,7 +8,7 @@ rpgle-repl streamlines this process - not only automatically compiling snippets 
 
 # Getting started
 
-* Building repl
+* [Building](https://github.com/tom-writes-code/rpgle-repl/wiki/Building) repl
 * Philosophy and technical overview
 * The main features
 * Navigating the repl interface
