@@ -2,9 +2,9 @@ rpgle-repl is a REPL tool for the RPG language on IBM i. A REPL (Read-Evaluate-P
 
 # Why rpgle-repl?
 
-Some of my most frequently asked questions are "how do these `%BIF`s (built in functions) respond to different inputs?" and "how do I write a free-format equivalent to this fixed format code?". To answer them, I would inevitably write a small program, set a breakpoint, and run it in debug to evaluate whichever variable I cared about at runtime.
+Some of my most frequently asked questions are "_how do these `%BIF`s (built in functions) respond to different inputs?_" and "_how do I write a free-format equivalent to this fixed format code?_". To answer them, I would inevitably write a small program, set a breakpoint, and run it in debug to evaluate whichever variable I cared about at runtime.
 
-rpgle-repl streamlines this process - not only automatically compiling snippets of code, but also dynamically recording changed variables without needing debug, and displaying the results on screen.
+rpgle-repl streamlines this process - not only automatically compiling snippets of code, but also dynamically recording changed variables and displaying the results on screen.
 
 # Getting started
 
