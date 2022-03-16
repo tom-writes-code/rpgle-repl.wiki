@@ -10,5 +10,5 @@ rpgle-repl streamlines this process - not only automatically compiling snippets 
 
 * Build and Launch [repl](https://github.com/tom-writes-code/rpgle-repl/wiki/Build-and-Launch)
 * Philosophy and technical overview
-* The main features
-* Navigating the repl interface
+* The [main features](https://github.com/tom-writes-code/rpgle-repl/wiki/How-to-use)
+* Navigating the [repl interface](https://github.com/tom-writes-code/rpgle-repl/wiki/Navigating-the-screen)
