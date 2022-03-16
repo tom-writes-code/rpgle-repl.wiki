@@ -2,7 +2,7 @@ REPL allows you to enter short snippets of RPG code into an interactive session 
 
 This immediate feedback is extremely useful in helping developers become comfortable with unfamiliar concepts.
 
-### Declaring variables
+# Declaring variables
 
 REPL supports both free and fixed format RPG, determining the type based on the first character of each line. Any line with a capital letter corresponding to a fixed format specification (`HFDICOP`) in the first column is treated as fixed format, otherwise free format is assumed.
 
@@ -14,7 +14,7 @@ Fixed format code is only partially supported, and will not be able to return th
 
 After building a snippet, evaluation is triggered by taking `F11`. This will create, compile, and execute the evaluating program. If this is successful, the message `Program ran successfully` is shown on screen.
 
-#### Evaluation types
+## Evaluation types
 
 REPL will evaluate a variable whenever it is changed by a free format RPG statement. Values changed as part of a fixed format statement, or as part of an embedded SQL statement will not be evaluated.
 
@@ -22,7 +22,7 @@ In addition, REPL records how many times a loop was executed, and the SQL state 
 
 ![Example showing an evaluation of an SQL statement within a do-while loop. The number of times the loop was executed is shown, along with the value of the variable after each iteration. An SQL statement also shows the sql state and sql code.](https://github.com/tom-writes-code/rpgle-repl/raw/main/readme-media/executing-loops-and-sql-statements.png)
 
-#### Investigating problems
+## Investigating problems
 
 If REPL is unable to compile the evaluating program, the message `Module not created. F7 to check spool files, F17 to view generated source` is shown. A similar message is shown if the module compiles normally, but the program cannot be created.
 
@@ -32,7 +32,7 @@ In this case, you will be directed to take `F7` to view the spool files to ident
 
 Alternatively, taking `F17` will display the temporary source generated for the evaluating program. This help to identify if the problem is within the snippet, or if REPL has introduced a coding defect while creating the evaluating program.
 
-#### Binding service programs
+## Binding service programs
 
 REPL can be used to bind in a service program as an easy way to access exported procedures. To help with this, reference source can be included using `/copy <library>/<file>,<member>` or `/include <library>/<file>,<member>`.
 
@@ -42,7 +42,7 @@ If reference source is included, REPL will assume that a service program should 
 
 Alternatively, `F23` can be used to access the `CRTSQLRPGI` and `CRTPGM` commands to allow amendments before submitting them.
 
-#### Debug mode
+## Debug mode
 
 Sometimes it is useful to add a breakpoint to be able to debug the evaluating program. This may be especially true for stepping through calls to exported procedures in bound service programs. To do this, the create, compile and execute function provided by `F11` can be broken down:
 
