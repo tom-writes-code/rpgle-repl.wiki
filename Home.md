@@ -14,3 +14,8 @@ rpgle-repl streamlines this process - not only automatically compiling snippets 
 * Philosophy and [technical overview](https://github.com/tom-writes-code/rpgle-repl/wiki/Technical-overview)
 * The [main features](https://github.com/tom-writes-code/rpgle-repl/wiki/How-to-use)
 * Navigating the [repl interface](https://github.com/tom-writes-code/rpgle-repl/wiki/Navigating-the-screen)
+
+# Acknowledgements
+
+* [@martintosney](https://github.com/martintosney) - for ceaseless encouragement and feedback as `repl` took shape, and taking entire responsibility for finding a way to deploy it
+* [@martintosney](https://github.com/martintosney), [@G-Goldstein](https://github.com/G-Goldstein) and [@burns238](https://github.com/burns238) for neverending cups of tea and being my earliest test subjects
