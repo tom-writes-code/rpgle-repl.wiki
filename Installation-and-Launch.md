@@ -4,6 +4,8 @@ You may either install from a save file, or build from source. See the "Upgradin
 
 ## Install (with script)
 
+Prerequisite: [IBM i Open Source packages](https://ibmi-oss-docs.readthedocs.io/en/latest/yum/README.html)
+
 There is a bash script that will download the release from Github and unpack it for you.
 
 * SSH to your IBM i
