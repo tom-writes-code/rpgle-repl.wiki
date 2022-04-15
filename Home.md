@@ -10,7 +10,7 @@ rpgle-repl streamlines this process - not only automatically compiling snippets 
 
 # Getting started
 
-* Build and Launch [repl](https://github.com/tom-writes-code/rpgle-repl/wiki/Build-and-Launch)
+* Install and Launch [repl](https://github.com/tom-writes-code/rpgle-repl/wiki/Installation-and-Launch)
 * Philosophy and [technical overview](https://github.com/tom-writes-code/rpgle-repl/wiki/Technical-overview)
 * The [main features](https://github.com/tom-writes-code/rpgle-repl/wiki/How-to-use)
 * Navigating the [repl interface](https://github.com/tom-writes-code/rpgle-repl/wiki/Navigating-the-screen)
