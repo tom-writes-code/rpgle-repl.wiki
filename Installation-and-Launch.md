@@ -35,7 +35,7 @@ To build this project, you need to install the [Bob build tool](https://github.c
 
 * Clone this repository onto the IFS of your IBM i
 * Set `curlib` and `objlib` in `iproj.json` to the library you wish to hold the built objects
-* From the root directory, run the command `makei all`
+* From the root directory, run the command `makei build`
 
 # Upgrading REPL
 
