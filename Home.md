@@ -7,11 +7,11 @@ Some of my most frequently asked questions are "_how do these `%BIF`s (built in 
 rpgle-repl streamlines this process - not only automatically compiling snippets of code, but also dynamically recording changed variables and displaying the results on screen.
 
 Check out this basic example:
-![Short GIF of REPL evaluating various values](https://github.com/tom-writes-code/rpgle-repl/raw/main/readme-media/repl-in-action.gif)
+![Short GIF of REPL evaluating various values](https://github.com/tom-writes-code/rpgle-repl/blob/main/.github/readme-media/repl-in-action.gif?raw=true)
 
 Thanks for visiting!
 
-![Example of REPL showing results detailing the repo details](https://github.com/tom-writes-code/rpgle-repl/raw/main/readme-media/rpgle-repl-details.png)
+![Example of REPL showing results detailing the repo details](https://github.com/tom-writes-code/rpgle-repl/blob/main/.github/readme-media/rpgle-repl-details.png)
 
 # Getting started
 
