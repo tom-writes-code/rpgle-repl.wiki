@@ -8,7 +8,7 @@ REPL supports both free and fixed format RPG, determining the type based on the 
 
 Fixed format code is only partially supported, and will not be able to return the same level of feedback as free format code, as shown in the following example.
 
-![Example showing the declaration of two variables in REPL - one using free format, and one using fixed format. The free format variable is evaluated, and the result is shown on screen. The fixed format variable cannot be evaluated.](https://github.com/tom-writes-code/rpgle-repl/raw/main/readme-media/declaring-free-and-fixed-variables.png)
+![Example showing the declaration of two variables in REPL - one using free format, and one using fixed format. The free format variable is evaluated, and the result is shown on screen. The fixed format variable cannot be evaluated.](https://github.com/tom-writes-code/rpgle-repl/blob/main/.github/readme-media/declaring-free-and-fixed-variables.png)
 
 ### Evaluation
 
@@ -20,13 +20,13 @@ REPL will evaluate a variable whenever it is changed by a free format RPG statem
 
 In addition, REPL records how many times a loop was executed, and the SQL state and code after any SQL statement. In the case that a variable has been executed multiple times within a loop, each individual evaluation is shown.
 
-![Example showing an evaluation of an SQL statement within a do-while loop. The number of times the loop was executed is shown, along with the value of the variable after each iteration. An SQL statement also shows the sql state and sql code.](https://github.com/tom-writes-code/rpgle-repl/raw/main/readme-media/executing-loops-and-sql-statements.png)
+![Example showing an evaluation of an SQL statement within a do-while loop. The number of times the loop was executed is shown, along with the value of the variable after each iteration. An SQL statement also shows the sql state and sql code.](https://github.com/tom-writes-code/rpgle-repl/blob/main/.github/readme-media/executing-loops-and-sql-statements.png)
 
 ## Investigating problems
 
 If REPL is unable to compile the evaluating program, the message `Module not created. F7 to check spool files, F17 to view generated source` is shown. A similar message is shown if the module compiles normally, but the program cannot be created.
 
-![Example showing the on-screen message when code cannot be compiled. In this instance, the user has misspelt the name of a variable.](https://github.com/tom-writes-code/rpgle-repl/raw/main/readme-media/unable-to-compile.png)
+![Example showing the on-screen message when code cannot be compiled. In this instance, the user has misspelt the name of a variable.](https://github.com/tom-writes-code/rpgle-repl/blob/main/.github/readme-media/unable-to-compile.png)
 
 In this case, you will be directed to take `F7` to view the spool files to identify any problems. The spool files for compilation are named `REPL_SRC` and `REPL_MOD`.
 
@@ -36,7 +36,7 @@ Alternatively, taking `F17` will display the temporary source generated for the 
 
 REPL can be used to bind in a service program as an easy way to access exported procedures. To help with this, reference source can be included using `/copy <library>/<file>,<member>` or `/include <library>/<file>,<member>`.
 
-![Example showing a reference source being included in the snippet with a procedure declared in the prototype being called.](https://github.com/tom-writes-code/rpgle-repl/raw/main/readme-media/adding-reference-source.png)
+![Example showing a reference source being included in the snippet with a procedure declared in the prototype being called.](https://github.com/tom-writes-code/rpgle-repl/blob/main/.github/readme-media/adding-reference-source.png)
 
 If reference source is included, REPL will assume that a service program should be bound, and will attempt to find a service program in the libary list with the same name as the member. If no such service program is found, the `CRTPGM` command will be shown, prompting the user to replace or remove the service program.
 
@@ -51,4 +51,4 @@ Sometimes it is useful to add a breakpoint to be able to debug the evaluating pr
 3. Place all required breakpoints, and return to REPL with `F12`
 4. Execute the current evaluating program by taking `F12`
 
-![Example showing a simple snippet and the corresponding debug session](https://github.com/tom-writes-code/rpgle-repl/raw/main/readme-media/debug-session.png)
+![Example showing a simple snippet and the corresponding debug session](https://github.com/tom-writes-code/rpgle-repl/blob/main/.github/readme-media/debug-session.png)
