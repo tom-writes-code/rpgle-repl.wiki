@@ -6,7 +6,7 @@ Several function keys have been provided to help format and manipulate snippets.
 
 Function key `F1` is used to show extended results, where there is not enough space to show the full result on the main REPL screen.
 
-![Example showing a long result visible via the F1 key. In the background, you can see that this result did not fit on screen on the main REPL homepage.](https://github.com/tom-writes-code/rpgle-repl/raw/main/readme-media/long-result.png)
+![Example showing a long result visible via the F1 key. In the background, you can see that this result did not fit on screen on the main REPL homepage.](https://github.com/tom-writes-code/rpgle-repl/blob/main/.github/readme-media/long-result.png)
 
 #### Line limit
 
@@ -24,7 +24,7 @@ You can choose to save individual snippets which you do not wish to be changed b
 
 `F21` also provides the option to load snippets. Initially, you are shown a list of your saved snippets. It is possible from here to view saved snippets belonging to other users, or all unsaved snippets. A short preview of the snippet is shown on screen, along with the date the snippet was created.
 
-![A list of saved snippets in REPLLOAD belonging to the current user (REPL). The snippet is named "Greeting", and a preview of the first few lines of the snippet is shown.](https://github.com/tom-writes-code/rpgle-repl/raw/main/readme-media/replload-saved-snippet.png)
+![A list of saved snippets in REPLLOAD belonging to the current user (REPL). The snippet is named "Greeting", and a preview of the first few lines of the snippet is shown.](https://github.com/tom-writes-code/rpgle-repl/blob/main/.github/readme-media/replload-saved-snippet.png)
 
 From here, individual snippets can be loaded to the current session, or deleted entirely. Other users snippets can be viewed and loaded, but you are only able to delete your own snippets.
 
@@ -32,4 +32,4 @@ From here, individual snippets can be loaded to the current session, or deleted 
 
 When entering fixed format code, you can add an on-screen ruler by taking `F4`. This will display a temporary column guide which will be cleared before evaluation.
 
-![Example showing REPL with a D-spec fixed format ruler on screen to help define a variable](https://github.com/tom-writes-code/rpgle-repl/raw/main/readme-media/fixed-format-ruler.png)
+![Example showing REPL with a D-spec fixed format ruler on screen to help define a variable](https://github.com/tom-writes-code/rpgle-repl/blob/main/.github/readme-media/fixed-format-ruler.png)
