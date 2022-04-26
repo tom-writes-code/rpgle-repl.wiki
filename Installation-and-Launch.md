@@ -31,7 +31,9 @@ There is a bash script that will download the release from Github and unpack it 
 
 ## Building From Source
 
-To build this project, you need to install the [Bob build tool](https://github.com/IBM/ibmi-bob). Then:
+To build this project, you need to install the [Bob build tool](https://github.com/IBM/ibmi-bob). We currently build with v2.3.5.
+
+Then:
 
 * Clone this repository onto the IFS of your IBM i
 * Set `curlib` and `objlib` in `iproj.json` to the library you wish to hold the built objects
