@@ -36,7 +36,7 @@ Alternatively, taking `F17` will display the temporary source generated for the 
 
 REPL provides a single default control statement of `ctl-opt;`, with no options specified. In order to keep the code sequence compliant around the framework code injected by REPL, this can only be changed via a pop-up available under `F16`.
 
-![Image of Control Statement edit pop-up with default text](https://user-images.githubusercontent.com/101675587/166951311-9cb8201c-8a7a-483e-99bb-83d2c5c348fc.png)
+![Image of Control Statement edit pop-up with default text](https://user-images.githubusercontent.com/101675587/166953242-ef1f0154-5c10-46f4-8dd3-ff630d9042a5.png)
 
 Users may edit the control statement for this snippet only, and may also overwrite their personal default control statement. This may be useful in organisations where separate developers or teams regularly use different control statements (perhaps to specify specific binding directories).
 
