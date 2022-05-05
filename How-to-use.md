@@ -38,7 +38,7 @@ REPL provides a single default control statement of `ctl-opt;`, with no options 
 
 ![Image of Control Statement edit pop-up with default text](https://user-images.githubusercontent.com/101675587/166953242-ef1f0154-5c10-46f4-8dd3-ff630d9042a5.png)
 
-Users may edit the control statement for this snippet only, or may also overwrite their personal default control statement. This may be useful in organisations where separate developers or teams regularly use different control statements (perhaps to specify specific binding directories).
+Users may edit the control statement for this snippet only, or may also overwrite their personal default control statement. This may be useful in organisations where separate developers or teams regularly use different control statements (perhaps to specify certain binding directories).
 
 The available options on screen are:
 * `F7=System default` - restore the control statement on screen to the system default, `ctl-opt;`
