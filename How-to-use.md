@@ -32,6 +32,32 @@ In this case, you will be directed to take `F7` to view the spool files to ident
 
 Alternatively, taking `F17` will display the temporary source generated for the evaluating program. This help to identify if the problem is within the snippet, or if REPL has introduced a coding defect while creating the evaluating program.
 
+## Setting Control statements
+
+REPL provides a single default control statement of `ctl-opt;`, with no options specified. In order to keep the code sequence compliant around the framework code injected by REPL, this can only be changed via a pop-up available under `F16`.
+
+![Image of Control Statement edit pop-up with default text](https://user-images.githubusercontent.com/101675587/166951311-9cb8201c-8a7a-483e-99bb-83d2c5c348fc.png)
+
+Users may edit the control statement for this snippet only, and may also overwrite their personal default control statement. This may be useful in organisations where separate developers or teams regularly use different control statements (perhaps to specify specific binding directories).
+
+The available options on screen are:
+* `F7=System default` - restore the control statement on screen to the system default, `ctl-opt;`
+* `F8=My default` - restore the control statement on screen to the user's default. If the user does not have a default, the system default is used instead
+* `F10=Save` - save the on-screen control statement to the current snippet
+* `F11=Save as default` - save the on-screen control statement to the current snippet, and also set this control statement to be this user's default
+* `F12=Cancel` - do not change the current snippet control statement
+
+### Changing the system default
+
+A maximum of a three-line system default control statement can be set using the following SQL statement - simply replace the lines as required:
+```
+INSERT INTO REPLSRC (LINE_NUMBER, CODE, SOURCE_TYPE)
+VALUES
+  (1, 'ctl-opt', 'control'),
+  (2, 'datedit(*ymd)', 'control'),
+  (3, 'bnddir(''MYDIR'');', 'control')
+```
+
 ## Binding service programs
 
 REPL can be used to bind in a service program as an easy way to access exported procedures. To help with this, reference source can be included using `/copy <library>/<file>,<member>` or `/include <library>/<file>,<member>`.
