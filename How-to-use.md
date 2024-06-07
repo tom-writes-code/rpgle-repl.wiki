@@ -22,6 +22,9 @@ In addition, REPL records how many times a loop was executed, and the SQL state 
 
 ![Example showing an evaluation of an SQL statement within a do-while loop. The number of times the loop was executed is shown, along with the value of the variable after each iteration. An SQL statement also shows the sql state and sql code.](https://github.com/tom-writes-code/rpgle-repl/blob/main/.github/readme-media/executing-loops-and-sql-statements.png)
 
+Finally, REPL includes the ability to print and make assertions about local variables, using replPrint and replEquals. These also support certain built in functions to make it easy to check out any values within your code!
+![Example showing replPrint and replEquals](https://github.com/tom-writes-code/rpgle-repl/assets/101675587/84cef604-fbec-4492-bd81-26a2bcab308f)
+
 ## Investigating problems
 
 If REPL is unable to compile the evaluating program, the message `Module not created. F7 to check spool files, F17 to view generated source` is shown. A similar message is shown if the module compiles normally, but the program cannot be created.
@@ -83,3 +86,7 @@ Sometimes it is useful to add a breakpoint to be able to debug the evaluating pr
 4. Execute the current evaluating program by taking `F12`
 
 ![Example showing a simple snippet and the corresponding debug session](https://github.com/tom-writes-code/rpgle-repl/blob/main/.github/readme-media/debug-session.png)
+
+## Bash Script
+
+Coming soon...
