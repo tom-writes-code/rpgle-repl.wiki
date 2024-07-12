@@ -169,30 +169,6 @@ For example, this faux-snippet has been created:
 This can be tested using the library, file, and member parameters on `REPLWRPR.SH`
 
 ```
-> rpgle-repl/replwrpr.sh -s 'repl tom'
-0
-
-> rpgle-repl/replwrpr.sh -s 'repl tom' -v
-** submitting build task for repl tom                  
-** build and run complete for snippet, fetching results
-Success, 1 tests passed, 0 tests failed              
-0                                                      
-
-> rpgle-repl/replwrpr.sh -s 'repl tom' -w
-** submitting build task for repl tom                  
-** build and run complete for snippet, fetching results
-Line 4 TEST-SUCCESS Success, lower(Tom) = tom          
-Success, 1 tests passed, 0 tests failed\n              
-0                                                      
-
-> rpgle-repl/replwrpr.sh -s 'repl tom' -x
-[as above, but also includes the compiler listing]
-```
-
-Failing tests are representing in the following way:
-
-
-```
 > rpgle-repl/replwrpr.sh -l wtom -f qrpglesrc -m repltest
 0
 
