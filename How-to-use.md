@@ -2,7 +2,7 @@ REPL allows you to enter short snippets of RPG code into an interactive session 
 
 This immediate feedback is extremely useful in helping developers become comfortable with unfamiliar concepts.
 
-# Declaring variables
+## Declaring variables
 
 REPL supports both free and fixed format RPG, determining the type based on the first character of each line. Any line with a capital letter corresponding to a fixed format specification (`HFDICOP`) in the first column is treated as fixed format, otherwise free format is assumed.
 
@@ -89,4 +89,128 @@ Sometimes it is useful to add a breakpoint to be able to debug the evaluating pr
 
 ## Bash Script
 
-Coming soon...
+A bash script `replwrpr.sh` is made available to be able to run snippets in REPL remotely. This can be launched in one of two ways:
+1. Running a saved snippet
+2. Running standalone source
+
+This can be useful for running assertions, as provided by replEquals. This will return a 0 if the program compiles and all tests pass, or a 0 otherwise. Assistance with details of a failure can be toggled with the various log levels.
+
+### Pre-requisites
+
+The library containing REPL (specifically, the commands REPLWRPR and REPLPRTR) must be in the library list when running this script.
+
+### Help
+
+Help can be accessed at any time by running `replwrpr.sh --help`.
+
+### Running a saved snippet
+
+**Note** that this will run any saved snippet with this name - but a snippet name only guarantees uniqueness under a single username. This can be addressed if it is required.
+
+![image](https://github.com/user-attachments/assets/7a6364ba-61cd-4929-a690-0ce011ba5700)
+
+The simplest way of running this test set is by saving it as a snippet. I have saved the above as "repl tom". This can be ran with various log levels as follows:
+
+```
+> rpgle-repl/replwrpr.sh -s 'repl tom'
+0
+
+> rpgle-repl/replwrpr.sh -s 'repl tom' -v
+** submitting build task for repl tom                  
+** build and run complete for snippet, fetching results
+Success, 1 tests passed, 0 tests failed              
+0                                                      
+
+> rpgle-repl/replwrpr.sh -s 'repl tom' -w
+** submitting build task for repl tom                  
+** build and run complete for snippet, fetching results
+Line 4 TEST-SUCCESS Success, lower(Tom) = tom          
+Success, 1 tests passed, 0 tests failed\n              
+0                                                      
+
+> rpgle-repl/replwrpr.sh -s 'repl tom' -x
+[as above, but also includes the compiler listing]
+```
+
+Failing tests are representing in the following way:
+
+
+```
+> rpgle-repl/replwrpr.sh -s 'repl tom'
+-1
+
+> rpgle-repl/replwrpr.sh -s 'repl tom' -v
+** submitting build task for repl tom                  
+** build and run complete for snippet, fetching results
+Failure, 0 tests passed, 1 tests failed                
+-1                                                                                                         
+
+> rpgle-repl/replwrpr.sh -s 'repl tom' -w
+** submitting build task for repl tom                      
+** build and run complete for snippet, fetching results    
+Line 4 TEST-FAILURE Failure, lower(Tom) = TOM, expected tom
+Failure, 0 tests passed, 1 tests failed                    
+-1                                                                                                             
+
+> rpgle-repl/replwrpr.sh -s 'repl tom' -x
+[as above, but also includes the compiler listing]
+```
+
+### Running a non-REPL snippet
+
+Snippets can be saved elsewhere on the system as required, and will be loaded into the system as though they were native REPL snippets. The snippets elsewhere must follow a few basic rules:
+* Control specifications are not required
+* Program return statements are not required
+* `**FREE` programs are not supported.
+
+For example, this faux-snippet has been created:
+![image](https://github.com/user-attachments/assets/5ffb5624-5c5f-497c-9b30-44b415dc6592)
+
+This can be tested using the library, file, and member parameters on `REPLWRPR.SH`
+
+```
+> rpgle-repl/replwrpr.sh -s 'repl tom'
+0
+
+> rpgle-repl/replwrpr.sh -s 'repl tom' -v
+** submitting build task for repl tom                  
+** build and run complete for snippet, fetching results
+Success, 1 tests passed, 0 tests failed              
+0                                                      
+
+> rpgle-repl/replwrpr.sh -s 'repl tom' -w
+** submitting build task for repl tom                  
+** build and run complete for snippet, fetching results
+Line 4 TEST-SUCCESS Success, lower(Tom) = tom          
+Success, 1 tests passed, 0 tests failed\n              
+0                                                      
+
+> rpgle-repl/replwrpr.sh -s 'repl tom' -x
+[as above, but also includes the compiler listing]
+```
+
+Failing tests are representing in the following way:
+
+
+```
+> rpgle-repl/replwrpr.sh -l wtom -f qrpglesrc -m repltest
+0
+
+> rpgle-repl/replwrpr.sh -l wtom -f qrpglesrc -m repltest -v
+** submitting build task for wtom/qrpglesrc/repltest   
+** build and run complete for snippet, fetching results
+Success, 1 tests passed, 0 tests failed\n              
+0                                                                                                                                                             
+
+> rpgle-repl/replwrpr.sh -l wtom -f qrpglesrc -m repltest -w
+** submitting build task for wtom/qrpglesrc/repltest      
+** build and run complete for snippet, fetching results   
+Line 400 TEST-SUCCESS Success, lower(Tom) = tom           
+Success, 1 tests passed, 0 tests failed\n                 
+0                                                                                                                                                                   
+
+> rpgle-repl/replwrpr.sh -l wtom -f qrpglesrc -m repltest -x
+[as above, but also includes the compiler listing]
+```
+
+Failure messages work in the same way as the REPL snippets.
