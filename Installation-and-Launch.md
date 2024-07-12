@@ -2,6 +2,8 @@
 
 You may either install from a save file, or build from source. See the "Upgrading REPL" section below if you already have the product on your system.
 
+The replwrpr.sh script may be copied directly from the repo into wherever it is required.
+
 ## Install (with script)
 
 Prerequisite: [IBM i Open Source packages](https://ibmi-oss-docs.readthedocs.io/en/latest/yum/README.html)
