@@ -95,7 +95,9 @@ A bash script `replwrpr.sh` is made available to be able to run snippets in REPL
 
 This can be useful for running assertions, as provided by replEquals. This will return a 0 if the program compiles and all tests pass, or a 0 otherwise. Assistance with details of a failure can be toggled with the various log levels.
 
-### Pre-requisites
+### Installation & Pre-requisites
+
+The latest REPLWRPR.SH script may require copying to the IBMi separately in order to be able to use it.
 
 The library containing REPL (specifically, the commands REPLWRPR and REPLPRTR) must be in the library list when running this script.
 
